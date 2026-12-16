@@ -309,8 +309,13 @@
 
 @media (max-width: 768px) {
 
-  .testimonials-frame {
+  /* .testimonials-frame {
     margin-top: -900px;
+  } */ 
+   /* если все есть и ето как било до */
+
+  .testimonials-frame {
+    margin-top: -600px;
   }
 
   /* Hide arrows */
@@ -428,7 +433,7 @@
 
 @media (max-width: 600px) {
   .testimonials-frame {
-    margin-top: -900px;
+    margin-top: -600px;
   }
 }
 
