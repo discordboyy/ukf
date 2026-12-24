@@ -4,6 +4,7 @@ import { lazy, Suspense } from "react";
 
 import Header from "./components/Header";
 import Footer from "./components/Footer";
+import CookieConsent from "./components/CookieConsent";
 
 // lazy pages
 const Home = lazy(() => import("./pages/Home"));
@@ -30,6 +31,7 @@ function App() {
       </Suspense>
 
       <Footer />
+      <CookieConsent />
     </HashRouter>
   );
 }
